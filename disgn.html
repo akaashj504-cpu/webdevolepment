@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developers Banner</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#fff;
+        }
+
+        span{
+            font-size:40px;
+        }
+
+        .am{
+            font-size:35px;
+        }
+
+        .main{
+            background:rgba(18,163,76,0.7);
+            padding:30px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .main ul{
+            display:flex;
+            gap:50px;
+            list-style:none;
+            margin-bottom: 0; /* Bootstrap bottom margin alignment fix */
+        }
+
+        .main ul li a{
+            text-decoration:none;
+            color:#111;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        .about{
+            display:flex;
+            width:100%;
+        }
+
+        .about .left{
+            width:50%;
+            background:#FFF4A3;
+            padding:30px;
+        }
+
+        .about .right{
+            width:50%;
+        }
+
+        .about img{
+            width:100%;
+            height:600px;
+            object-fit:cover;
+        }
+
+        .contact-section{
+            background:#2e99ae;
+            padding:60px;
+        }
+
+        .contact-box{
+            display:flex;
+            justify-content:space-between;
+            gap:30px;
+        }
+
+        .form-box{
+            width:48%;
+            background:#647b82;
+            padding:30px;
+            border-radius:10px;
+        }
+
+        input,
+        textarea{
+            width:100%;
+            padding:15px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            border-radius:8px;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            background:#008cff;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#006fd6;
+        }
+
+        .map-box{
+            width:48%;
+        }
+
+        footer{
+            background:#1f2933;
+            color:white;
+            padding:60px 80px;
+        }
+
+        .footer-content{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="main">
+    <h1 style="color:white;">DEVELOPERS</h1>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="Log in.html">Log In</a></li>
+        <li><a href="Register.html">Register</a></li>
+        <li><a href="Contact.html">Contact Us</a></li>
+    </ul>
+</div>
+
+<!-- Carousel Starts (FIXED & CLOSED PROPERLY) -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="introduction.jpeg" class="d-block w-100" style="height:700px; object-fit:cover;" alt="Slide 1">
+        </div>
+        <div class="carousel-item">
+            <img src="intro 2.jpeg" class="d-block w-100" style="height:700px; object-fit:cover;" alt="Slide 2">
+        </div>
+        <div class="carousel-item">
+            <img src="intro 3.jpeg" class="d-block w-100" style="height:700px; object-fit:cover;" alt="Slide 3">
+        </div>
+    </div>
+
+    <!-- Previous Button -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+
+    <!-- Next Button (FIXED MISSING COMPONENT) -->
+    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+
+</div>
+<!-- Carousel Ends -->
+    
+<!-- About Section -->
+<div class="about">
+    <div class="left">
+        <span>
+            Top <span class="am">Tech</span>
+            <b>Developer</b> !...
+        </span>
+        <br><br>
+        <p>
+            Learning about company overviews, what they include and how to write one
+            can help you create an effective overview for an organization.
+            Company overviews help introduce a new organization, its goals and mission,
+            allowing investors and customers to understand the company's value.
+        </p>
+        <br>
+        <p>
+            A company overview is a part of a business plan that summarizes important
+            information such as company history, mission, management, services,
+            location and future goals. It provides a clear understanding of the
+            organization and its objectives.
+        </p>
+        <br>
+        <p>
+            A well-written company overview can improve trust and attract investors,
+            customers and business partners by presenting the company's strengths
+            and vision in a professional manner.
+        </p>
+    </div>
+
+    <div class="right">
+        <img src="company.jpeg" alt="Company Image">
+    </div>
+</div>
+
+<!-- Contact Section -->
+<div class="contact-section">
+    <h1 style="text-align:center; margin-bottom:40px; color: white;">
+        Our Location
+    </h1>
+
+    <div class="contact-box">
+        <!-- Contact Form -->
+        <div class="form-box">
+            <h2 style="text-align:center; color: white; margin-bottom: 20px;">
+                Contact Us
+            </h2>
+
+            <form onsubmit="return myFunction()">
+                <input type="text" id="name" placeholder="Enter Your Name" required>
+                <input type="email" id="email" placeholder="Enter Your Email" required>
+                <textarea id="message" placeholder="Enter Your Message" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+        <!-- Google Map -->
+        <div class="map-box">
+            <iframe
+                src="https://www.google.com/maps?q=Chennai&output=embed"
+                width="100%"
+                height="450"
+                style="border:0; border-radius:10px;"
+                allowfullscreen
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<!-- Footer Starts -->
+<footer>
+    <div class="footer-content">
+        <!-- Logo -->
+        <div>
+            <h1>Top Tech Developer</h1>
+        </div>
+
+        <!-- Projects -->
+        <div>
+            <h3>Projects</h3>
+            <p>Houses</p>
+            <p>Rooms</p>
+            <p>Flats</p>
+            <p>Apartments</p>
+        </div>
+
+        <!-- Company -->
+        <div>
+            <h3>Company</h3>
+            <p>How We Work</p>
+            <p>Capital</p>
+            <p>Security</p>
+            <p>Sales</p>
+        </div>
+
+        <!-- Help -->
+        <div>
+            <h3>Help</h3>
+            <p>Privacy</p>
+            <p>Terms &amp; Conditions</p>
+            <p>Blog</p>
+            <p>FAQs</p>
+        </div>
+    </div>
+</footer>
+<script>
+function myFunction() {
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    if(name === "" || email === "" || message === "") {
+        alert("Not Submitted");
+        return false;
+    }
+    console.log("--- New Form Submission ---");
+    console.log("Name: " + name);
+    console.log("Email: " + email);
+    console.log("Message: " + message);
+    console.log("---------------------------");
+
+    alert("Successfully Submitted");
+    return true;
+}
+</script>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
